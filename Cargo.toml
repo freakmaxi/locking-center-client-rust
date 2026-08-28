@@ -1,0 +1,20 @@
+[package]
+name = "locking-center-client"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+description = "Rust client for Locking-Center, a TCP mutex server that synchronizes access to shared resources between services"
+license = "Apache-2.0"
+repository = "https://github.com/freakmaxi/locking-center"
+keywords = ["mutex", "lock", "distributed", "synchronization"]
+categories = ["concurrency", "network-programming"]
+
+[lib]
+name = "locking_center_client"
+path = "src/lib.rs"
+
+[dependencies]
+# Intentionally none: the client is built on std::net only.
+
+[dev-dependencies]
+# Intentionally none: the tests use std only.
