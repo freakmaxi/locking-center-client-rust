@@ -8,11 +8,15 @@ key. Only one caller holds a given key at a time, the rest queue up and are serv
 
 ## Installation
 
-Add the crate to your `Cargo.toml`:
+```shell
+cargo add locking-center-client
+```
+
+Or add it to your `Cargo.toml` directly:
 
 ```toml
 [dependencies]
-locking-center-client = { path = "../locking-center/clients/rust" }
+locking-center-client = "0.1"
 ```
 
 The crate has no dependencies beyond `std`.
